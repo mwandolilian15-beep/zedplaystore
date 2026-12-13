@@ -1,9 +1,0 @@
-{
-  "name": "ZedPlay Store",
-  "short_name": "ZedPlay",
-  "start_url": "/",
-  "display": "standalone",
-  "background_color": "#090d18",
-  "theme_color": "#090d18",
-  "description": "Discover Android games from Zambia."
-}
